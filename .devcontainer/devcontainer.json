@@ -1,0 +1,10 @@
+{
+  "name": "ATM10 Minecraft Server",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "hostRequirements": {
+    "cpus": 4,
+    "memory": "32gb",
+    "storage": "64gb"
+  },
+  "forwardPorts": [25565]
+}
